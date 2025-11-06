@@ -1,139 +1,127 @@
-body {
-    margin: 0;
-    padding: 0;
-    font-family: "Roboto", sans-serif;
-  }
-  
-  
-  .cima {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: black;
-    padding: 10px 20px;
-   
-  }
-  
-  h1 {
-    color: white;
-    font-size: 25px;
-    font-family: "Monoton", sans-serif;
-    margin: 0;
-  }
-  
-
-  .menu-btn {
-    background-color: black;
-    color: white;
-    border: none;
-    font-size: 30px;
-  }
- 
-   .menu {
-    display: none;
-    flex-direction: column;
-    background-color: black;
-    position: absolute;
-    top: 60px; 
-    right: 0;
-    width: 100%;
-    text-align: center;
-   
-  }
-  
-  .menu a {
-    color: white;
-    padding: 10px;
-    text-decoration: none;
-    font-size: 18px;
-    border-top: 1px solid #333;
-  }
-  
-  .menu a:hover {
-    background-color: #333;
-  }
-  
-
-  .menu.active {
-    display: flex;
-  }
-  
- 
-  .container {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 10px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-  
-  img {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    display: block;
-    margin: 0 auto;
-  }
-  
-  h2 {
-    font-size: 30px;
-    text-align: center;
-    margin-top: 20px;
-    font-family: "Monoton", sans-serif;
-  }
-  
-  p {
-    font-size: 20px;
-    margin: 20px;
-    text-align: center;
-  }
-  
-
-  @media screen and (min-width: 1200px) {
-    .menu-btn {
-      display: none; 
-    }
-  
-    .menu {
-      display: flex;              
-      position: static;           
-      flex-direction: row;        
-      background: none;          
-      width: auto;
-      gap: 30px;
-      align-items: center;
-    }
-  
-    .menu a {
-      border: none;
-      font-size: 20px;
-      color: white;
-    }
-  
-    .menu a:hover {
-      background-color: transparent;
-      text-decoration: underline;
-    }
-  
-    .cima {
-      justify-content: space-between; 
-     .container {
+body{
+  margin: 0;
+  padding: 0;
+}
+.container{
+      width: 1000px;
+      height: 600px;
+      display: block;
+      margin: 0 auto; 
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 30px;
       align-items: center;
-    }
+      justify-items: center;
+}
+.cima{
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+}
+button{
+  background-color: black;
+  color: white;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+h1{
+  color: white;
+  font-size: 25px;
+  margin-left: 10px;
+  font-family: "Monoton", sans-serif;
+  font-style: normal;
+}
+
+img{
+  width: 500px;
+  height: 500px;
+  margin-right: 10px;
+ display: block;
+ text-align: center;
+}
+p{
+  font-size: 30px;
+  margin: 20px;
+  text-align: center;
+}
+h2{
+  font-size: 30px;
+  text-align: center;
+  margin-top: 20px;
+  font-family: "Monoton", sans-serif;
+  font-style: normal;
   
-    h2 {
-      text-align: left;
-      margin-left: 40px;
-    }
-  
-    p {
-      text-align: left;
-      margin: 40px;
-    }
+}
+.menu-btn{
+  display: none;
+}
+.menu {
+  display: flex; 
+  padding-right: 40px;
+  list-style: none;
+  background: none;
+  gap: 30px;
+  align-items: center;
+}
+.menu a {
+  border: none;
+  font-size: 30px;
+  color: white;
+}
+
+.menu a:hover {
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 1200px) {
+  .container{
+      width: 100%;
+      height: auto;
   }
+  img{
+      width: 100%;
+      height: auto;
+  }
+  .menu {
+      display: none;
+      flex-direction: column;
+      background-color: black;
+      text-align: center;
+      
+    }
+    .menu-btn {
+      display: block;
+      background-color: black;
+      color: white;
+      border: none;
+      font-size: 30px;
+      cursor: pointer;
+      padding: 10px;
+    
+    }
+    .menu a {
+      color: white;
+      padding: 10px;
+      text-decoration: none;
+      font-size: 18px;
+      border-top: 1px solid #333;
+    }
+    .menu{
+      display: none;
+      flex-direction: column;
+      background-color: black;
+      position: absolute;
+      top: 60px;
+      right: 0;
+      width: 100%;
+      text-align: center;
+    }
+    
+    .menu a:hover {
+      background-color: #333;
+    }
+    
+    .menu.active {
+      display: flex;
+    }
 }
